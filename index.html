@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>יארצייט, הורדה לאנדרואיד</title>
+<meta name="description" content="אפליקציה קטנה לאנדרואיד ששומרת תאריכי פטירה לפי הלוח העברי, מזכירה מראש, ועובדת בלי אינטרנט. הורדה ישירה, בחינם.">
+<meta name="theme-color" content="#0E1420">
+<link rel="canonical" href="https://156hgi-prog.github.io/yahrzeit/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="יארצייט">
+<meta property="og:title" content="יארצייט, הורדה לאנדרואיד">
+<meta property="og:description" content="לוח זיכרון קטן לאנדרואיד: תאריכי פטירה לפי הלוח העברי, תזכורת מראש, ושני ווידג'טים. בלי אינטרנט, בלי חשבון, בלי פרסומות.">
+<meta property="og:url" content="https://156hgi-prog.github.io/yahrzeit/">
+<meta property="og:image" content="https://156hgi-prog.github.io/yahrzeit/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1420'/%3E%3Cpath d='M16 5.5c2.9 3.9 4.7 6 4.7 8.8a4.7 4.7 0 0 1-9.4 0c0-2.8 1.8-4.9 4.7-8.8z' fill='%23D8AE48'/%3E%3Crect x='12.6' y='19.5' width='6.8' height='7.2' rx='1.6' fill='%23EFE6CE'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0E1420;
+    --bg-deep:#0B1019;
+    --card:#18202E;
+    --card-2:#1C2332;
+    --line:#2A3446;
+    --text:#E9EDF5;
+    --text-soft:#C6D0E0;
+    --muted:#95A2B9;
+    --gold:#D8AE48;
+    --gold-deep:#C9A227;
+    --gold-ink:#171204;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Hebrew",sans-serif;
+    font-size:17px;
+    line-height:1.65;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
+  h1,h2,h3{line-height:1.2;margin:0}
+  p{margin:0}
+  a{color:var(--gold)}
+  img{display:block;max-width:100%;height:auto}
+
+  /* hero */
+  .hero{padding:14px 0 26px}
+  .flame{width:34px;height:34px;margin-bottom:14px;opacity:.95}
+  h1{font-size:clamp(2.5rem,11vw,3.6rem);font-weight:800;letter-spacing:-.5px}
+  .kicker{margin-top:6px;color:var(--gold);font-size:1.05rem;font-weight:600;letter-spacing:.2px}
+  .lead{margin-top:18px;color:var(--text-soft);font-size:1.12rem;max-width:34em}
+
+  /* download */
+  .dl{
+    margin-top:6px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:22px;
+    display:grid;
+    gap:22px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:linear-gradient(#E3BC5C,#C9A227);
+    color:var(--gold-ink);
+    font-size:1.12rem;font-weight:700;
+    padding:16px 30px;border-radius:14px;
+    text-decoration:none;
+    border:1px solid #EBCB74;
+    box-shadow:0 8px 22px rgba(201,162,39,.16);
+    width:100%;
+  }
+  .btn:hover{filter:brightness(1.05)}
+  .btn:focus-visible{outline:3px solid #EBCB74;outline-offset:3px}
+  .btn svg{width:22px;height:22px;flex:none}
+  .dl-meta{margin-top:12px;color:var(--muted);font-size:.95rem;text-align:center}
+  .dl-qr{
+    display:flex;align-items:center;gap:16px;
+    border-top:1px solid var(--line);padding-top:20px;
+  }
+  .dl-qr img{width:132px;border-radius:10px;background:#fff;padding:7px}
+  .dl-qr p{color:var(--muted);font-size:.95rem;max-width:16em}
+
+  /* sections */
+  section{margin-top:44px}
+  h2{font-size:1.35rem;font-weight:700;margin-bottom:16px}
+  .h2-gold{color:var(--gold)}
+
+  /* features */
+  .features{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .features li{
+    position:relative;padding-inline-start:26px;color:var(--text-soft);
+  }
+  .features li::before{
+    content:"";position:absolute;inset-inline-start:6px;top:.62em;
+    width:7px;height:7px;border-radius:50%;background:var(--gold-deep);
+  }
+  .widget-card{
+    margin-top:22px;display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;
+  }
+  .widget-card img{border-radius:14px;width:96px}
+  .widget-card h3{font-size:1.05rem;margin-bottom:6px}
+  .widget-card p{color:var(--muted);font-size:.98rem}
+
+  /* screenshots */
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0;padding:0}
+  .shots figure{margin:0}
+  .shots img{
+    border:1px solid var(--line);border-radius:16px;background:var(--bg);
+    width:100%;
+  }
+  .shots figcaption{margin-top:9px;color:var(--muted);font-size:.9rem;line-height:1.45}
+
+  /* steps */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:16px}
+  .steps li{
+    counter-increment:step;position:relative;padding-inline-start:44px;color:var(--text-soft);
+  }
+  .steps li::before{
+    content:counter(step);
+    position:absolute;inset-inline-start:0;top:-1px;
+    width:30px;height:30px;border-radius:50%;
+    display:grid;place-items:center;
+    background:rgba(216,174,72,.12);
+    border:1px solid rgba(216,174,72,.45);
+    color:var(--gold);font-weight:700;font-size:.95rem;
+  }
+  .note{margin-top:18px;color:var(--muted);font-size:.95rem}
+
+  /* privacy */
+  .panel{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;
+  }
+  .panel p + p{margin-top:12px}
+  .panel{color:var(--text-soft)}
+
+  /* meta strip */
+  .meta{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+    background:var(--bg-deep);border:1px solid var(--line);border-radius:18px;padding:18px;
+  }
+  .meta div span{display:block;color:var(--muted);font-size:.85rem;margin-bottom:4px}
+  .meta div strong{font-weight:700;font-size:1rem;color:var(--text)}
+
+  footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+  @media (min-width:700px){
+    .wrap{padding:44px 24px 72px}
+    .dl{grid-template-columns:1fr auto;align-items:center;gap:28px;padding:26px}
+    .btn{width:auto;min-width:260px}
+    .dl-meta{text-align:start}
+    .dl-qr{border-top:0;border-inline-start:1px solid var(--line);padding-top:0;padding-inline-start:26px}
+    .dl-qr img{width:176px}
+    .widget-card{grid-template-columns:120px 1fr;padding:22px}
+    .widget-card img{width:120px}
+  }
+  @media (max-width:560px){
+    .shots{
+      display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+      gap:12px;margin-inline:-20px;padding:0 20px 8px;
+      -webkit-overflow-scrolling:touch;
+    }
+    .shots figure{flex:0 0 66%;scroll-snap-align:center}
+    .meta{grid-template-columns:1fr;gap:12px}
+    .meta div{display:flex;justify-content:space-between;align-items:baseline}
+    .meta div span{margin:0}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <svg class="flame" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3.5c3.6 4.9 5.9 7.6 5.9 11.1a5.9 5.9 0 0 1-11.8 0c0-3.5 2.3-6.2 5.9-11.1z" fill="#D8AE48"/>
+      <path d="M16 11.5c1.7 2.4 2.7 3.7 2.7 5.3a2.7 2.7 0 0 1-5.4 0c0-1.6 1-2.9 2.7-5.3z" fill="#F3E4BE"/>
+    </svg>
+    <h1>יארצייט</h1>
+    <p class="kicker">לוח זיכרון</p>
+    <p class="lead">אפליקציה קטנה לאנדרואיד ששומרת את תאריך הפטירה העברי של כל אדם שתשמרו, ומזכירה לכם לפני שהוא מגיע. בלי אינטרנט, בלי חשבון, בלי פרסומות.</p>
+  </header>
+
+  <section class="dl" id="download" aria-label="הורדה">
+    <div>
+      <a class="btn" href="yahrzeit.apk" download="yahrzeit.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 19.5h15"/>
+        </svg>
+        הורדת האפליקציה
+      </a>
+      <p class="dl-meta">קובץ APK · גרסה 1.8 · 133 קילובייט · אנדרואיד 7 ומעלה</p>
+    </div>
+    <div class="dl-qr">
+      <img src="qr.png" alt="קוד QR שפותח את הדף הזה בטלפון" width="150" height="150">
+      <p>סורקים את הקוד עם המצלמה, והדף הזה נפתח בטלפון.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>מה יש בפנים</h2>
+    <ul class="features">
+      <li>לוח שנה עברי שלם, עם סימון על כל יום שיש בו יארצייט.</li>
+      <li>כל אדם נשמר עם התאריך העברי שלו, והתאריך מחושב מחדש בכל שנה.</li>
+      <li>תזכורת לפני התאריך, כדי שתדעו מראש ולא ביום עצמו.</li>
+      <li>ייבוא של רשימה שלמה מקובץ CSV, עם בדיקה של כל שורה לפני שהיא נכנסת.</li>
+    </ul>
+    <div class="widget-card">
+      <img src="shot-widget.webp" alt="ווידג'ט של יארצייט על מסך הבית" width="120" height="120">
+      <div>
+        <h3>שני ווידג'טים למסך הבית</h3>
+        <p>רשימה של הימים הקרובים, ולוח שנה קטן. רואים את מה שצריך בלי לפתוח את האפליקציה.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>איך זה נראה</h2>
+    <div class="shots">
+      <figure>
+        <img src="shot-calendar.webp" alt="מסך לוח השנה העברי באפליקציה" width="520" height="1000" loading="lazy">
+        <figcaption>לוח השנה העברי. כל יום שיש בו יארצייט מסומן.</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-upcoming.webp" alt="מסך רשימת היארצייטים הקרובים" width="520" height="1000" loading="lazy">
+        <figcaption>הרשימה מראה כמה ימים נשארו לכל אחד.</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-import.webp" alt="מסך ייבוא רשימה מקובץ CSV" width="520" height="1000" loading="lazy">
+        <figcaption>ייבוא מקובץ CSV, עם בדיקה של כל שורה.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>איך מתקינים</h2>
+    <p class="note" style="margin-top:0;margin-bottom:18px;color:var(--text-soft)">
+      האפליקציה לא נמצאת בחנות. היא נבנתה אצלנו במשפחה ומתפרסמת כאן ישירות, ולכן אנדרואיד יציג אזהרה. זו התנהגות רגילה לכל אפליקציה שלא מגיעה מחנות Play. זה לא אומר שיש בקובץ משהו רע.
+    </p>
+    <ol class="steps">
+      <li>לוחצים על כפתור ההורדה. הקובץ יורד לתיקיית ההורדות בטלפון.</li>
+      <li>פותחים את הקובץ שהורד. אם מופיעה הודעה שהטלפון לא מרשה התקנה ממקור לא מוכר, לוחצים על "הגדרות" בתוך ההודעה, ומפעילים את האפשרות עבור הדפדפן או אפליקציית הקבצים שממנה הורדתם.</li>
+      <li>חוזרים אחורה ומאשרים "התקנה". אם מופיע חלון של Play Protect, בוחרים "התקן בכל זאת".</li>
+      <li>פותחים את יארצייט. בפעם הראשונה היא תבקש רשות לשלוח התראות, וזה מה שמאפשר לה להזכיר לכם.</li>
+    </ol>
+    <p class="note">אם כבר מותקנת אצלכם גרסה קודמת, מתקינים את 1.8 מעליה, והנתונים נשארים במקומם.</p>
+  </section>
+
+  <section>
+    <h2>פרטיות</h2>
+    <div class="panel">
+      <p>לאפליקציה אין הרשאת אינטרנט בכלל. היא לא יכולה לשלוח שום דבר החוצה, גם אם תבקשו ממנה. כל השמות והתאריכים נשמרים במכשיר שלכם בלבד.</p>
+      <p>אין חשבון, אין הרשמה, אין פרסומות, ואין שום רכיב שממשיך לעקוב אחריכם. גם הדף הזה לא אוסף עליכם כלום.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>הגרסה</h2>
+    <div class="meta">
+      <div><span>גרסה</span><strong>1.8</strong></div>
+      <div><span>עודכן</span><strong>22 בדצמבר 2026</strong></div>
+      <div><span>גודל הקובץ</span><strong>133 קילובייט</strong></div>
+    </div>
+    <p class="note">זו הגרסה העדכנית. אם המספר שרשום אצלכם בטלפון קטן מ־1.8, יש כאן גרסה חדשה יותר.</p>
+  </section>
+
+  <footer>
+    יארצייט · דף הורדה בלבד. אין כאן מעקב, אין קוקיז, ואין שום קובץ שנטען מבחוץ.
+  </footer>
+
+</main>
+</body>
+</html>
